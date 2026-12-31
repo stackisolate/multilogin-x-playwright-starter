@@ -1,6 +1,7 @@
 # Multilogin X + Playwright (Python) Automation Starter
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/stackisolate/multilogin-x-playwright-starter/blob/main/multilogin_x_api_diagnostics.ipynb)
+[![Open Cost Planner in Colab](https://img.shields.io/badge/Open%20Cost%20Planner%20in%20Colab-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/stackisolate/multilogin-x-playwright-starter/blob/main/multilogin_workspace_cost_planner.ipynb)
 [![Website](https://img.shields.io/badge/Interactive%20Hub-stackisolate.github.io-10b981)](https://stackisolate.github.io/)
 [![LinkedIn](https://img.shields.io/badge/Author-Vuong%20Le-0A66C2)](https://www.linkedin.com/in/antidetect-promo-code/)
 
@@ -24,6 +25,7 @@ python multilogin_playwright_starter.py
 ## Included Files
 - `multilogin_playwright_starter.py` — Starts an isolated Multilogin X profile via Local API v2, connects Playwright over CDP, checks workspace IP health, and stops the profile cleanly.
 - `multilogin_x_api_diagnostics.ipynb` — Runnable **Google Colab** diagnostic notebook for validating proxy latency and generating your local Multilogin X API config.
+- `multilogin_workspace_cost_planner.ipynb` — Runnable **Google Colab** workspace sizing and proxy cost planner notebook.
 - `requirements.txt` — Minimal pinned dependencies (`playwright`, `requests`).
 
 ## Interactive Tools & Verified Multilogin Promo Codes
